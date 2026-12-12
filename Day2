@@ -1,0 +1,90 @@
+
+public class Day2 {
+
+	public static void main(String[] args) {
+		//two pointer array. array is a group of information.
+		//sliding window: set of number operation.... a group of consecutive elements that move through the array.
+		/*int[] arr = {2, 4, 6, 8, 10};
+		int target  =16;
+		int left = 0;
+		int right = arr.length- 1;
+		
+		while(left<right) {
+			int sum= arr[left]+arr[right];
+			
+			if(sum == target) {
+				System.out.println(arr[left]+" "+ arr[right]);
+				break;
+			}
+			else if(sum<target){  //mostly this works.... till match comes
+				left++;
+			}
+			else {  //works if the last index is higher than the target value.
+				right--;
+			}
+		}*/
+		
+		//pointers travelling in same direction
+		/*int[] arr= {1, 1, 2, 2, 2, 3, 4, 5, 5, 6};
+		int slow=0; //0th index
+		for (int fast=1 ; fast<arr.length ; fast++) {
+			if(arr[slow] != arr[fast]) { // work only for non match numbers. 
+				slow++; // since slow is fixed all duplicate will be removed when a non same elements come...
+				arr[slow]=arr[fast]; //replace the non similar number to be slow value... , similar numbers are ignored.
+			}
+			
+		}
+		for (int i = 0 ; i<=slow;i++) {
+			System.out.print(arr[i]+" ");
+		}*/
+		
+		
+		//sliding window:
+		
+		    
+		       /* int[] arr = {2, 1, 5, 1, 3, 2};
+		        int k = 3;
+
+		        // 1. Build the first window
+		        int Sum = 0;
+		        for (int i = 0; i < k; i++) {
+		            Sum += arr[i];
+		        }
+
+		        int maxSum = Sum;
+
+		        // 2. Slide the window: add new right element, remove old left element
+		        for (int right = k; right < arr.length; right++) {
+		            Sum += arr[right];        // add element entering window
+		            Sum -= arr[right - k];    // remove element leaving window
+		            maxSum = Math.max(maxSum, Sum);
+		        }
+
+		        System.out.println("maxSum element: "+maxSum);*/
+		
+		
+		
+		
+		
+		
+		//sliding window with variable size:
+		
+		int[] arr= {100,200,300,500,600,100,200,400};
+		int target =700;
+		int left = 0;
+		
+		
+		int sum=0;
+		for (int right=1; sum< target; right++) {
+			sum=sum+arr[right];
+			
+			
+		}
+		
+		System.out.println(sum);
+		    
+	
+
+	}
+
+}
