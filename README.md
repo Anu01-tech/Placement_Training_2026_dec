@@ -17,6 +17,7 @@ Practice Platforms	LEARNSQUARE SyntaxWorks, HackerRank, LeetCode
 
 
 **Day	Core Topic	Key Concepts Covered	LeetCode Assignments	Status**
+
 01	Advanced Arrays & Complexity	Prefix/suffix sums, Kadane's algorithm, time & space complexity.
 
 02	Two Pointers & Sliding Window	Opposite/same-direction pointers, fixed & variable windows.
