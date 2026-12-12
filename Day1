@@ -1,0 +1,213 @@
+/* variable, method, constructor, block */
+
+/* create object :
+ * class_name object_name = new constructor() */
+
+// method: name, return type, calling method: object_name.method name...
+
+//constructor: same name as class name... , no return type
+
+//block: 1.instance block(belongs to object of a block), 2.static block (belongs to class)
+
+//variable: local_variable:inside method, instance_variable: inside class, static_variable: 
+
+
+
+
+
+
+
+/* public class Adya {
+	int a = 10;
+	static int a1=6; //static variable
+	
+	//constructor.
+	public Adya() {
+		System.out.println("Contructor");
+	}
+	
+	//instance block
+	public class Demo{
+	//int a = 10;
+		{
+			System.out.println("instance block");
+		}
+		
+		static {
+			System.out.println("static block");
+		}		
+	}
+	
+	//method.
+	void m1()
+	{
+		int b = 20;
+		System.out.println("Method");
+		System.out.println("a= "+a);
+		System.out.println("b= "+b);
+		
+	}
+
+	public static void main(String[] args) {
+		Adya dd = new Adya();
+		dd.m1();
+
+	}
+
+}
+
+*/
+
+
+
+
+
+
+
+
+/*
+public class Adya{
+	static int a = 10;
+	static int b = 20;
+	static int sum= a+b;
+	static int difference = b-a;
+	static int mul = b*a;
+	static int div = b/a;
+
+
+    public static void main(String[] args) {
+    	Adya op = new Adya();
+	    System.out.println("Addition: " + op.sum);
+	    System.out.println("Addition: " + op.difference);
+	    System.out.println("Addition: " + op.mul);
+	    System.out.println("Addition: " + op.div);
+    }
+	
+}
+
+*/
+
+
+
+
+
+
+
+
+/*
+//array:
+public class Adya{
+	public static void main(String[] args) {
+		int[] sales = {10,20,30,40,50};
+		
+		for (int i=0;i<sales.length ;i++) {
+			System.out.println(sales[i]);
+		}
+		System.out.println();
+		
+		//sub array:
+		for (int i =0; i<sales.length;i++) { //fixing one element, and traverse the others
+			for (int j =i;j<sales.length;j++) {  //traverse the elements 
+				for (int k=i;k<=j;k++) {  //print the elements
+					System.out.print(sales[k]+" ");
+				}
+				System.out.println();
+			}
+			System.out.println();
+		}		
+    }
+	
+}*/
+
+
+
+
+
+//ArrayList = pre-defined class
+//Integer is a wrapper class...
+/*import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.Scanner;
+public class Adya{
+	//public static void main(String[] args) {   */
+		/*ArrayList<Integer> sales = new ArrayList<>();  // creating ArrayList...
+		
+		sales.add(100);
+		sales.add(200);
+		sales.add(300);
+		sales.add(400);
+		System.out.println(sales);
+		System.out.println();*/
+		
+		//int [] sale = {100,200,300,400,500,600,700};
+		//Scanner scanner = new Scanner(System.in);
+		
+		/*System.out.println("Print the starting index: ");
+		int start = scanner.nextInt();
+		//int start =0;
+		
+		//int end=2;
+		System.out.println("Print the ending index: ");
+		int end = scanner.nextInt();
+		
+		int sum =0;
+		
+		for (int i=start;i<=end; i++) {
+			sum=sum+sale[i];
+		}
+		System.out.println("Sum of elements: "+sum);*/
+		
+		/*int n=sale.length;
+		long[] suffix =new long[n];
+		suffix[n-1] = sale[n-1];
+		for (int i =n-2;i>=0;i--) {
+			suffix[i] = suffix[i+1]+sale[i];
+		}
+		System.out.println(Arrays.toString(suffix));*/
+		
+		
+		/*
+		//pivot element.
+		int[] arr = {1,7,3,6,5,6};
+		long total=0;
+		long leftsum=0;
+		for (int value:arr) {
+			total=total+value;
+		}
+		int pivot=-1;
+		for(int i =0;i<arr.length;i++) {
+			long rightsum=total-leftsum-arr[i];
+			if(leftsum==rightsum) {
+				pivot=i;
+				break;
+			}
+			leftsum=leftsum+arr[i];
+			}
+		System.out.println("Pivot Index: "+pivot);
+		
+		
+		//scanner.close();*/ 
+
+
+		
+		
+		
+		
+		
+		
+		//maximum sum of subarray:
+        public class Adya{
+	    public static void main(String[] args) { 
+		int[] arr= {-2,1,-3,-4,-1,2,1,-5,4};
+		long maxsum= arr[0];
+		for(int i=0;i<arr.length;i++) {
+			long sum = 0;
+			for(int j=i; j<arr.length;j++) {
+				sum=sum+arr[j];
+				maxsum=Math.max(maxsum, sum);
+			}
+		}
+		System.out.println(maxsum);
+	    }
+        }
+		
