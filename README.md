@@ -24,11 +24,17 @@ Practice Platforms	LEARNSQUARE SyntaxWorks, HackerRank, LeetCode
 03	Strings, Hashing & Collections	Frequency maps, sets, anagram grouping, hash-based optimization.
 
 04	Searching, Sorting & Matrices	Binary search on answer, merge/quick sort, matrix traversal	.
+
 05	Linked Lists	Singly/doubly lists, dummy nodes, reversal, fast/slow pointers.
+
 06	Stacks, Queues & Monotonic	Monotonic stacks/queues, expression evaluation, next greater.
+
 07	Recursion & Backtracking	Recursion trees, decision trees, pruning, permutations.
+
 08	Trees, BST & Heaps	Traversals, height, diameter, BST validation, priority queues.
+
 09	Graphs & Greedy Algorithms	Adjacency lists, BFS/DFS, cycle detection, interval scheduling.
+
 10	Dynamic Programming	Optimal substructure, memoisation, tabulation, 1D/2D DP.
 
 **📂 Repository Architecture**
