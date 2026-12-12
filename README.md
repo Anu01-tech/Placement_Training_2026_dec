@@ -1,10 +1,10 @@
-🚀 10-Day Core DSA Training | Java Track
+**🚀 10-Day Core DSA Training | Java Track**
 Program: LEARNSQUARE x SRMIST | Trainee: Anugraha PJ | Batch: JAVA 5
 
-📖 Project Overview
+**📖 Project Overview**
 This repository serves as a comprehensive archive of my daily Java solutions, guided demonstrations, and hands-on assignments completed during the 10-Day Core DSA Training Program. It demonstrates practical application of Data Structures and Algorithms using Java, focusing on optimal time/space complexity and clean code practices.
 
-📋 Program Specifications
+**📋 Program Specifications**
 Attribute	Details
 Training Provider	LEARNSQUARE in association with SRMIST
 Curriculum Track	Core DSA - Java (60-Hour Track)
@@ -15,7 +15,7 @@ Practice Platforms	LEARNSQUARE SyntaxWorks, HackerRank, LeetCode
 🗓️ Curriculum & Progress Tracker
 Update the status column (⏳ Pending, 🔄 In Progress, ✅ Completed) as you progress through the training.
 
-Day	Core Topic	Key Concepts Covered	LeetCode Assignments	Status
+**Day	Core Topic	Key Concepts Covered	LeetCode Assignments	Status**
 01	Advanced Arrays & Complexity	Prefix/suffix sums, Kadane's algorithm, time & space complexity	53, 238, 169, 724, 121	⏳
 02	Two Pointers & Sliding Window	Opposite/same-direction pointers, fixed & variable windows	167, 15, 11, 3, 209	⏳
 03	Strings, Hashing & Collections	Frequency maps, sets, anagram grouping, hash-based optimization	242, 49, 128, 560, 347	⏳
@@ -29,19 +29,9 @@ Day	Core Topic	Key Concepts Covered	LeetCode Assignments	Status
 📂 Repository Architecture
 The source code is organized sequentially by day within the src directory, mirroring the curriculum progression.
 
-text
-Placement_Training_2026_dec/
-├── src/
-│   ├── Day1_AdvancedArrays.java
-│   ├── Day2_TwoPointers.java
-│   ├── Day3_HashingCollections.java
-│   ├── Day4_SortingMatrices.java
-│   ├── Day5_LinkedLists.java
-│   └── ... (Additional daily assignments)
-└── README.md
-Note: Each daily file includes a mix of guided demonstrations, independent practice, and timed coding tasks.
 
-💻 Technical Skills Demonstrated
+
+**💻 Technical Skills Demonstrated**
 Data Structures: Arrays, Strings, Linked Lists, Stacks, Queues, Trees, Graphs, Heaps.
 
 Algorithmic Patterns: Sliding Window, Two Pointers, Fast/Slow Pointers, Monotonic Stack, BFS/DFS, Dynamic Programming (Memoisation & Tabulation).
@@ -65,12 +55,12 @@ Select the cloned directory and click Finish.
 
 Run: Open any .java file and select Run As → Java Application.
 
-👨‍💻 Author & Contact
-Anugraha PJ
+**👨‍💻 Author & Contact**
+**Anugraha PJ**
 
 Batch: B - JAVA 5
 
-Email: anugraha27tech@gmail.com
+**Email: anugraha27tech@gmail.com**
 
-LinkedIn: linkedin.com/in/anugraha-p-j
+**LinkedIn: linkedin.com/in/anugraha-p-j**
 
