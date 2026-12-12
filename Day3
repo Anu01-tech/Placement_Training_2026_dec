@@ -1,0 +1,155 @@
+/* set:
+ * tree set
+ * hash set
+ * linked hash
+ * 
+ * list
+ * vector
+ * array list
+ * linked list
+ * 
+ * vector hash table
+ * (iteration)
+ */
+
+import java.util.*;
+import java.util.Set;
+import java.util.Map;
+
+public class Day3 {
+	
+	
+
+	public static void main(String[] args) {
+		// string class:
+		String ss= new String("Hello");
+		String s2 =ss.concat(" Mam");
+		System.out.println(s2);
+		
+		
+		//equal:
+		String s1 = "Hello";
+		if(ss==s1) { //have separate memory allocations...
+			System.out.println("Equal");
+		}else {
+			System.out.println("Not Equal");
+		}
+		
+		if(ss.equals(s1)) {
+			System.out.println("Equal");
+		}else {
+			System.out.println("Not Equal");
+		}
+		
+		
+		//iteration:
+		int [] ids = {102,204,320,450,675};
+		for (int id :ids) {
+			if(id == 675) {
+				System.out.println("Student Found");
+			}
+		}
+		
+		
+		//hash set:            gonlinetool:659603
+		
+		HashSet<Integer> hs = new HashSet<>(); //object creation.
+
+
+        hs.add(1);
+		hs.add(2);
+		hs.add(1);
+		
+		System.out.println("HashSet Size: "+ hs.size());
+		System.out.println("Elements in HashSet: " + hs);
+		
+		//set, list ,map
+		
+		//map:
+		/*int[] nums= {1,2,3,1,1,2};
+		Map<Integer, Integer> map = new HashMap<>();
+		for(int num : nums) {
+			if(map.containsKey(num)) {
+				map.put(num,  map.get(num)+1);
+			}else {
+				map.put(num, 1);
+			}
+		}
+		System.out.println(map);
+		*/
+		
+		
+		//set:
+		int[] nums = {1,2,3,1,1,2};
+		Set<Integer> set=new HashSet<>();
+		for(int num : nums) {
+			set.add(num);		
+		}
+		System.out.println(set);
+		
+		
+		
+		//string builder:
+		StringBuilder sb =new StringBuilder("SRM"); //String is immutable, string builder is mutable.
+		sb.append(" Chennai");
+		System.out.println(sb);
+		//System.out.println(reverse.sb);
+		
+		//priority Queue:
+		
+		PriorityQueue<Integer> pq = new PriorityQueue<>();
+		pq.add(30);
+		pq.add(50);
+		pq.add(10);
+		pq.add(20);
+		pq.add(40);
+		pq.add(60);
+		System.out.println("Priorirty Queue:   "+pq.peek());
+		
+		
+		int arr[] = {2,4,6,8,10};
+		int sum = 0;
+		for(int num :arr) {
+			sum = sum+num;
+			System.out.print(sum+" ");
+		}
+		
+		/*
+		 set: collection of unique elements.
+		 class used: Hash table, dictionary
+		 lagecy problem: class are synchonized, application is down.
+		 problem: duplicate, null values, dissimilar -- list.
+		 
+		 
+		 */
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		/*
+		 what is class?
+		 how many data types?
+		 */
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+
+	}
+
+}
