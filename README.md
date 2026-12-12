@@ -68,7 +68,7 @@ Run: Open any .java file and select Run As → Java Application.
 👨‍💻 Author & Contact
 Anugraha PJ
 
-Batch: JAVA 5
+Batch: B - JAVA 5
 
 Email: anugraha27tech@gmail.com
 
